@@ -1,0 +1,45 @@
+# Checks a project handed in, and runs its test in LfsUI's emulator. The token can only read, and there are no secrets:
+# the test is a stranger's code. merge.yml goes on when this ends well.
+name: check
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: iznoguuud/lfs
+          path: .lfs
+          persist-credentials: false
+      - name: The rules of the hub, the checks of LfsUI
+        id: rules
+        shell: bash
+        env:
+          LFS: .lfs
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: node tools/hub.js rules "$BASE" "$HEAD" >> "$GITHUB_OUTPUT"
+      - name: LfsUI, its latest release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo iznoguuud/lfs --pattern '*-setup.exe' --dir $env:RUNNER_TEMP
+          $setup = (Get-Item "$env:RUNNER_TEMP\*-setup.exe").FullName
+          $run = Start-Process $setup '/VERYSILENT', '/SUPPRESSMSGBOXES', "/DIR=$env:RUNNER_TEMP\LfsUI" -Wait -PassThru
+          exit $run.ExitCode
+      - name: The project's test
+        shell: pwsh
+        env:
+          PROJECT: ${{ steps.rules.outputs.project }}
+        run: |
+          & "$env:RUNNER_TEMP\LfsUI\LfsUIRunnerCon.exe" "projects\$env:PROJECT\$env:PROJECT.lfsproj" test=1
+          exit $LASTEXITCODE

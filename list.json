@@ -1,0 +1,1306 @@
+{
+ "format": 1,
+ "groups": [
+  "First steps",
+  "Servers and communities",
+  "Races",
+  "Driving",
+  "The car",
+  "Tools"
+ ],
+ "projects": [
+  {
+   "name": "admin",
+   "description": "Looks after a server: votes, idle drivers, the chat, the next race, tracks and cars in turn, a menu for admins, for the next race, the track, the cars, handicaps, the layouts and the mods allowed too; the rules of a league: races by minutes or km, pit stops to make, levels, a pit window, speeding in the pit lane, resets, slow laps, controls, the grid, qualifying groups. Server admin in LfsUI Runner",
+   "group": "Servers and communities",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "commands": "true",
+   "packets": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/admin.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/admin.lfsproj",
+     "sha256": "fe278c3f31518d3b72d8f1b317a29e1bf4119e320ebb86d9b1110badd36d3080",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/admin.md",
+     "sha256": "959ac7c5799c3c56e602de3d3795a7c6a382b2556ac5f5355faa15e74edb2369",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "archive",
+   "description": "Keeps the results of every multiplayer replay LFS has saved, and shows them again: the races, their results, your wins and best laps",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/archive.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/archive.lfsproj",
+     "sha256": "1cd14974fbafa08d86725c1849457381ac6e6c102f09f63def13c6d42aa19d61",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/archive.md",
+     "sha256": "3210d4da490598a15ddd3852cc794d34741cde4986dd1330c4491f9c6b76ee63",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "career",
+   "description": "Driver careers: XP for laps, clean streaks and personal bests; levels, titles and ranks",
+   "group": "Servers and communities",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/career.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/career.lfsproj",
+     "sha256": "73073e351f2608553fc5e0fb51533b3ffdcd3d26d3d96b55fed2c9cc2dd29f03",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/career.md",
+     "sha256": "b6ea8f11408c1a0aa476dea1ea987e87d2e7bf78b309d91cc236b5ce63522607",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "checkpoints",
+   "description": "Time trials on courses you place while driving, with live gaps and medals",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/checkpoints.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/checkpoints.lfsproj",
+     "sha256": "225f2cde8d362fed21a455b322f2f04175f5b8a018cbc654e89960715a4d7104",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/checkpoints.md",
+     "sha256": "db282a5abdd50bbb8a563fe974eed0a439391e9fee9ce505570c4925d30d0e4c",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "coach",
+   "description": "Where a lap was lost, corner by corner against your best",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/coach.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/coach.lfsproj",
+     "sha256": "4e3ab6652f2c94abbcfc4f15894ef64d52e38651e70982f8338b4a9f1745e9e7",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/coach.md",
+     "sha256": "a345b7af88973b6e4faba49f82328ef05e570d17aa4c9011dd53388cfa1d3b8b",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "codriver",
+   "description": "Pace notes made from a drive, shown and read to you when you drive the stage again",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/codriver.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/codriver.lfsproj",
+     "sha256": "726cd0dbfd70d8f10a9692a456008f92d1cdaa5eca4cd30def5b2d021c53e130",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/codriver.md",
+     "sha256": "ac0a2becf5cb224c7c0e4eb18da02061b2bfb13de5e61664e5145bfc3d17c1cf",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "cruise",
+   "description": "A cruise server: money, a car shop, speed cameras, fuel and repairs, police, delivery jobs",
+   "group": "Servers and communities",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "commands": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/cruise.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/cruise.lfsproj",
+     "sha256": "b8b08e138ebb0d0c687a0696a47678adf26b1b8be0dad39b40b04197c7902c97",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/cruise.md",
+     "sha256": "7b48adb08d513f2dd724fc83e623bc507db6c144e49a49bccabbbd1c4006acd9",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "cruise-xt",
+   "description": "A larger cruise server: accounts with their history, owned cars, wanted levels and pursuits, statistics",
+   "group": "Servers and communities",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "commands": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/cruise-xt.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/cruise-xt.lfsproj",
+     "sha256": "d33b5a72c0f17d58d27e56a50404f57462635df83809cbd41b0929ef4ca71913",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/cruise-xt.md",
+     "sha256": "0ec447e23377bd3d4242fca00a9a93ee5f6c4b2b18841283b9159ae6e79cb2e9",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "daily",
+   "description": "A challenge a day, with medals and streaks",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/daily.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/daily.lfsproj",
+     "sha256": "34661ba203a89e9ef5eff3c9bc1a41ad091b5d919f32c3eca43bf5b2753cbe1d",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/daily.md",
+     "sha256": "cce0f2a4dc948630dc6d605816211b5f5e70febc9f703401fee0c2dcf5c7ef95",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "dash",
+   "description": "A dashboard drawn over LFS: rev counter, pedals, fuel, warning lights, a map of the track, lap times and speed against the best lap, a radar, flags, forces, tyres and the steering wheel. It needs OutGauge, and OutSim for the last three",
+   "group": "The car",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/dash.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/dash.lfsproj",
+     "sha256": "6caed777cb75b99c80fbe77fcb2a715f3226b7608b49566ddb6738a8634358b9",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/dash.md",
+     "sha256": "5b96b32f00d2ecac30b2d1ecbdbaa578096e7f4459431e8bacfaff21a882e73a",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "director",
+   "description": "A TV director: the camera on the incident, the finish or the closest battle of a race you watch",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/director.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/director.lfsproj",
+     "sha256": "dd1d7800cd26072164a13ee4b51e98163e8a7429f190a8580657bc0a95e2be3c",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/director.md",
+     "sha256": "35bac3eab44fc63dda201eca703c0a2a53c57b762f5af248f5eaa7a5c635d13e",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "discord",
+   "description": "Tells a Discord channel the results of races, records, a season's standings, wins, kicks and contacts, whatever your projects tell it, as cards with tables. With a bot it reads there too: chat, questions, commands",
+   "group": "Servers and communities",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "commands": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [
+    "discord.com"
+   ],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/discord.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/discord.lfsproj",
+     "sha256": "790d6e84763ad592227d85fb943eac043cd9e828d4f27a2e413a2da80385546e",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/discord.md",
+     "sha256": "003c1b605048eb833b3d65200f2fe38c42dd809abc31b448a06372d52a35946a",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "doppelganger",
+   "description": "An AI car that drives your own best lap, at a pace you set or just ahead of or behind you",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/doppelganger.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/doppelganger.lfsproj",
+     "sha256": "b397fa4c7d36c40edfabf88a6121c392cf9dd4cf0d65e59d4999b7a9e6585598",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/doppelganger.md",
+     "sha256": "97ad62bd265a7ea31b4733b1d354117f347cd7dbe9468bc244e4a7e9f348e469",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "drift",
+   "description": "Drifts scored by their angle, speed and duration, in combos, for every player of a server too",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/drift.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/drift.lfsproj",
+     "sha256": "9838d2942e81a09b8597ce4a26a641b54d3a70bc2ac59ba14df0c9b22c0816e9",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/drift.md",
+     "sha256": "619ae22a99901cc4bd33904b4d0ffcc6277288f890616976a30e9dd81a14e9c2",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "engineer",
+   "description": "Tells what a setup amounts to: ride frequency, damping, balance in roll, downforce and top speed, from the car LFS exports in the garage; compares two of them",
+   "group": "The car",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/engineer.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/engineer.lfsproj",
+     "sha256": "d63dcfd24c11a527ec70e39f2f6abe0c4a5233409d162223989c61c1f276795f",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/engineer.md",
+     "sha256": "3e809b439c6f41f2d73e3b077978a6579af1990e2f3c6eee6e5a8aa09a22f661",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "fragile",
+   "description": "A delivery game: delicate cargo, paid for what survives the drive. It needs OutSim",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/fragile.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/fragile.lfsproj",
+     "sha256": "2efe03cf73932d4f949624698ce0ec0c457768b22c7fb682de88891de672610b",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/fragile.md",
+     "sha256": "e53471d0b54e8bd76365f93407524325c36831c252c74c213f53c20bf989db9e",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "grip",
+   "description": "Shows understeer, oversteer, locked wheels and wheelspin, and where they keep happening. It needs OutSim",
+   "group": "The car",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/grip.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/grip.lfsproj",
+     "sha256": "1a4d970e903c7a828d40da7ae63cd41b32c3984d85b0eb9a858b6cdee677deb4",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/grip.md",
+     "sha256": "446f015cd8fbd4109370da8039ec716d1a1d1318ac570c06deeea0ea5e8ad1aa",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "handicap",
+   "description": "Races between drivers of different speed, ranked by their usual pace",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/handicap.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/handicap.lfsproj",
+     "sha256": "68deadd9f23fc5faa69e75e4040c4cbed43d6e52e5e004e15ed2bba1128e3a6c",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/handicap.md",
+     "sha256": "f3a26543e2fd82ef04eae458904b238bc1cca1a0e17895f9fe7364c0308422b1",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "hotpotato",
+   "description": "A party game: a ticking bomb is passed on by staying close to another car, and the last car with lives wins",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/hotpotato.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/hotpotato.lfsproj",
+     "sha256": "0dbf204469c53ab999dba1aeabf9dfe05fd426cacee1933c758de5af3d541ca4",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/hotpotato.md",
+     "sha256": "c78415419ded079507da60fa25211fb7c656ee598bd4ea24dce6098cb7b147e5",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "knockout",
+   "description": "An elimination race: the last car of each lap is out",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "commands": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/knockout.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/knockout.lfsproj",
+     "sha256": "a45ca1dd5e3ddd09a270f5641692530177863b67556394c0846bd057f6e07734",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/knockout.md",
+     "sha256": "228e9654b16c8ab9d1504cbbcd5167a7e9bf0cbdc7949a1a7eda0703ea6fbf32",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "laptimes",
+   "description": "A lap times league with records, personal bests, boards, and the gap to them at each split; the world records of LFS World",
+   "group": "Servers and communities",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [
+    "www.lfsworld.net"
+   ],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/laptimes.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/laptimes.lfsproj",
+     "sha256": "5a84d943a3cc5c58742454b8640e204cdbc76989cfe4d6959169ee4cf7d09a08",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/laptimes.md",
+     "sha256": "565bfad2bd50ac9e1157912ae4904ca6b19b31e424570c0aa791409cc82f8f29",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "marshal",
+   "description": "Race control for admins: the lights of the track and of a layout, which flash by themselves before a car in trouble, and the pit lane of a layout with its speed limit and an exit that can be closed",
+   "group": "Servers and communities",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "commands": "true",
+   "packets": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/marshal.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/marshal.lfsproj",
+     "sha256": "2226f874a5db98d9da19737e742333c53c3acce64cbddc69569d5f26d06fdc6a",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/marshal.md",
+     "sha256": "8260ba3315e25a8582bd46243f8495fa4f9b1a0208694cfd429b0efe38b488bc",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "mods",
+   "description": "Tells the other projects the names of LFS's mods, which it asks LFS's web API for. It looks through all of them too. It has no screens",
+   "group": "Tools",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [
+    "id.lfs.net",
+    "api.lfs.net"
+   ],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/mods.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/mods.lfsproj",
+     "sha256": "3cb408b1edeb3d99ef34497b139f744e31eae7d65456093f2d62429feb18ce34",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/mods.md",
+     "sha256": "77f6d505552f1fdfa026b5525208f52e8bd65edf42c68df3f28e844a44602f01",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "reaction",
+   "description": "A reaction game with the track's start lights: who drives off first after green, and who too early",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/reaction.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/reaction.lfsproj",
+     "sha256": "ed3260b54946aa2d988eb8fe3ce185660c46ae42b3db1128d7b5ac54e89282d6",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/reaction.md",
+     "sha256": "363a02405b48429e945eb59df25bfcd5ac677b9bcf3e9f384d1755532d00a8ac",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "regularity",
+   "description": "A regularity rally: hold a set average speed past secret controls, the fewest points win",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/regularity.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/regularity.lfsproj",
+     "sha256": "0ac9109834430f10a6de4a66e4e9ad5c263c237792b13baabd3d1b0227b648de",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/regularity.md",
+     "sha256": "c88221199dd350d4d240e4cd263b0b53e0552ec911dee383d03980af744f0f67",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "relay",
+   "description": "Two pairs race a circuit each, passing the baton at a stop in a zone the host marks. Solo practice is available",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/relay.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/relay.lfsproj",
+     "sha256": "e4de16b49251d51de2866c05f0228afe6e8398f9fc7506f1f51634dc032df801",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/relay.md",
+     "sha256": "99e4d972add3f482d2035ba8cec44c9fc595feaed354605290988dcff8788fb6",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "reporter",
+   "description": "Comments on a race while it runs, then prints a front page about it: headline, driver of the day, key moments",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/reporter.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/reporter.lfsproj",
+     "sha256": "13cbef4114ce258146315b974153bee50964e898f382f6b62e9a542cd4672a3c",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/reporter.md",
+     "sha256": "ff8f6f9feba57245152274c56e8475a5ec91816ca792ba605ba6625d81b6e2b9",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "results",
+   "description": "Tells the result of each race as a table, with the gaps, penalties and the fastest lap, for your Discord channel",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/results.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/results.lfsproj",
+     "sha256": "aca6a003155ea1ed95610c6e26768566bc0c52c83877a74a133e4d78b7f55713",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/results.md",
+     "sha256": "e49aa06eb378c18f4937cdae01d2fb4787cc2b0a198857c94b9d1e52b3e77bf4",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "rivals",
+   "description": "Your record against every other driver: passes, battles, contacts, results",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/rivals.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/rivals.lfsproj",
+     "sha256": "caf116b5ab87fa3f48a6d6908a0cfa12a0149cfba8df42631785b287a4b43f33",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/rivals.md",
+     "sha256": "f8412de056490b0c5ebf9d0501aba8e49c81447ec20ed9a718881ad5472677e3",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "safetycar",
+   "description": "A safety car after a crash or on call: an AI driver leads the field, speeding and overtaking are noted; a virtual one without it",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "commands": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/safetycar.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/safetycar.lfsproj",
+     "sha256": "4417acc96ec74065a7f47ada1730845ed24759010e2ef127a9704abadd8dc503",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/safetycar.md",
+     "sha256": "24430a3654b80c91e9eac04d664c79a6bb7516ea931a7cbd94cd50e5845a77fe",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "sample",
+   "description": "The smallest complete project: two menus and a HUD",
+   "group": "First steps",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "commands": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/sample.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/sample.lfsproj",
+     "sha256": "1eee80db00919519b507777b625360cf5854ea81e38f404337e001f9de02101f",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/sample.md",
+     "sha256": "6f420b4fe34b61d0c9ed2362b36f48f5b68553b496a5424b75bc2ff9015d03da",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "scrutineer",
+   "description": "Checks the setups drivers send against the limits an admin sets for each car, tells what does not fit, and who has not sent one",
+   "group": "Servers and communities",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "commands": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/scrutineer.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/scrutineer.lfsproj",
+     "sha256": "ebd0b397e876212f59e4927d2d4808f455b37fa2b4671eea8e29e7667bc47da7",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/scrutineer.md",
+     "sha256": "538cb16f14e34a7ec9b1423da1ea94f3f6235daf8dfd368bb3cd087b4758133b",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "season",
+   "description": "A championship: calendar, points and standings, for every player of a server too",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/season.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/season.lfsproj",
+     "sha256": "0af852b9f59ba38b3c4848c9953cc67f4c759eb64acd9c5c3aadc2d760313372",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/season.md",
+     "sha256": "ba84f10229b6ee50054a8d03b2d64f58f80dae9c64cb7d2f74b3880efec35675",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "sessionstate",
+   "description": "Tells the other projects which cars are stopped, in the pit lane or under a flag. It has no screens. Converted from a module of GIS Hub",
+   "group": "Tools",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/sessionstate.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/sessionstate.lfsproj",
+     "sha256": "ca068ce067f52410a5ce58eb7684c96d054e6a095cd08e12e1f593752e9c5516",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/sessionstate.md",
+     "sha256": "8c41a27d475001e205d6875e559a256b62cd1b301f183193b3dc379dc35d96ac",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "setups",
+   "description": "Compares two saved setups value by value, and tells which of them a player has sent",
+   "group": "The car",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/setups.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/setups.lfsproj",
+     "sha256": "f13a414563f8d227cc532a912fe4c4020f147a2805651c5210ddf9b30325dec4",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/setups.md",
+     "sha256": "2666bf2aeecf4e89f4c5a84ce93cbea4d4c56190f92518d6782badfbf8d09bc3",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "shifter",
+   "description": "A shift light that learns the car, beeps, and judges your shifts and pedals. It needs OutSim",
+   "group": "The car",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/shifter.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/shifter.lfsproj",
+     "sha256": "b9d4a340042ef2cb997dcc6f7fbe94776ce707d0d0b1e0117a3a0c99e5a49469",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/shifter.md",
+     "sha256": "d60ebc4a6c309d0764eb53e3d493c3e87cc9c3cb9c33fe7917eb6dd7369d1acf",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "slalom",
+   "description": "A slalom put on the road before your car, with seconds for cones hit or passed on the wrong side",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/slalom.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/slalom.lfsproj",
+     "sha256": "5763496f77da63a8906bebbba8afe0eaecd58ba59601eb76e0016570d36facf3",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/slalom.md",
+     "sha256": "7616460e130d9bdd0c14192750de3604e0b74bf2d8987d506032728a3d0e2044",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "spotter",
+   "description": "The gaps ahead and behind in seconds, cars alongside, slow cars ahead, said by a voice too",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/spotter.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/spotter.lfsproj",
+     "sha256": "107521f14e0cd211205f193af4ef24189bb0aa1344173311f4067eaff7dcd9d8",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/spotter.md",
+     "sha256": "bd272a4c7b705a2be457750b84c423b1baa50423458bf9115abab9b5c6d131c0",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "steward",
+   "description": "Judges how drivers race: points, licences, warnings, drive-throughs",
+   "group": "Servers and communities",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "commands": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/steward.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/steward.lfsproj",
+     "sha256": "0e98ef3587a8c5d2d828948fb06a70a7342aca6f016439df9ecdf6ce4588076d",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/steward.md",
+     "sha256": "6b8b5e201c15d6f0cb1dcfb2e2277c87853b5516b79f1f47f8fa6c9ff0870d0a",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "strategist",
+   "description": "Race strategy: the stint's pace, the fuel, where a pit stop would bring you back; a voice says when to stop for fuel",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/strategist.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/strategist.lfsproj",
+     "sha256": "240145989018ada7b5e282ab82a6bb0a112a5a2896737c3cf9a728b43d17f608",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/strategist.md",
+     "sha256": "b5c063deee8ba606cd92f48ef71f9e33cf57913c3188ee5687eeda791f071cdf",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "surveyor",
+   "description": "Measures places on a track, for another project's script",
+   "group": "Tools",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/surveyor.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/surveyor.lfsproj",
+     "sha256": "39c17c729b2c69a7f6e40b2fa10f2cbd6d203c45de8356e0791fc1b19932a118",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/surveyor.md",
+     "sha256": "5e2d21527b908601b5463191ead9da92015d79a337b53a5521d1ee70ae083b13",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "telemetry",
+   "description": "Draws one or two laps of a replay over the game: speed, pedals, the time between them and the line on a map",
+   "group": "Driving",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/telemetry.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/telemetry.lfsproj",
+     "sha256": "d7c0fd577a373fdef98942a99070447f74e1e5d7a4f330cd0e49eb505a2b9c06",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/telemetry.md",
+     "sha256": "24076ab5ed301c541d64482ca6894af19b5e45ec1a2f884b719e407ca0770569",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "teleporter",
+   "description": "Puts your car at a place chosen in a menu; places are added while driving. Converted from a module of GIS Hub",
+   "group": "Tools",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/teleporter.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/teleporter.lfsproj",
+     "sha256": "d33e5cb4600dbea87e94652b3239f35d21e49962ef348c26cb22fb7e1b11e0f3",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/teleporter.md",
+     "sha256": "2aea6bcd3c5655466df1bacdb4ffac44fc04a5318ac146a80fb0f42e111a9411",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "testbench",
+   "description": "Measures laps, starts and stops of your setups, and tells which is better",
+   "group": "The car",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/testbench.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/testbench.lfsproj",
+     "sha256": "33c93c6530fc79e4031aacf581778bf8f7d71857cf648db8213cdb42307bc2b7",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/testbench.md",
+     "sha256": "211b9e614323f27432d2f94e43762a0ab051b9e5763d137e00c3598597c1c198",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "tote",
+   "description": "A betting office with play money: odds from each driver's results, bets on the winner and the podium",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/tote.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/tote.lfsproj",
+     "sha256": "cdff3fc22334231975fe36ca66bda266e3291ccdeec2ce7622d1824a33bc8131",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/tote.md",
+     "sha256": "a81d1a15d304ca36eb49277579d7eaa1ab20e6c435bbfb35a21bfb77207b87e2",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "touge",
+   "description": "A 1v1 cat-and-mouse duel with a live gap bar along the track, role swaps, and match records",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/touge.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/touge.lfsproj",
+     "sha256": "97ccc8ee675716b67bf8a46425d6233d1ad01423f063142d779a632af180741c",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/touge.md",
+     "sha256": "45f7c9e23f023692a4332129fc23c8247cbb5be941790b1e2ad8924e080a7565",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "tow",
+   "description": "A tow service: a stuck car is put back on the road when no one is near, for some time and a number of tows a race",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/tow.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/tow.lfsproj",
+     "sha256": "74ba4bde9c647734dc3253b74f91f1e1a2c50d80d1ac85c7eb870d2d36f3266a",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/tow.md",
+     "sha256": "d04ebb11884d4970389ce09a23b2a30fd222a2a39cc80c9193560903221e9a2f",
+     "was": ""
+    }
+   ],
+   "example": true
+  },
+  {
+   "name": "wetpaint",
+   "description": "A turf war: every car paints the road it drives over, faster paint covers slower, and the most points win the round",
+   "group": "Races",
+   "author": "iznoguuud",
+   "version": "1.0",
+   "licence": "GPL-3.0-or-later",
+   "needs": "1.0.0.0",
+   "host": "true",
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "web": [],
+   "page": "https://github.com/iznoguuud/lfs/blob/main/Demos/LfsUIStudio/.projects/wetpaint.md",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/wetpaint.lfsproj",
+     "sha256": "dab1a510163b2b6abc84e7a15cccb44957215ad222d60d021b50096e14ca56e9",
+     "was": ""
+    },
+    {
+     "url": "https://raw.githubusercontent.com/iznoguuud/lfs/a267550e8ff07d11e2a92be08ab82be9142c3abb/Demos/LfsUIStudio/.projects/wetpaint.md",
+     "sha256": "25a2ccf958df2725eb6b03adb02caee9256a837ea8d899d1c22ebef7cecdd49b",
+     "was": ""
+    }
+   ],
+   "example": true
+  }
+ ]
+}

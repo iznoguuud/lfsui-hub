@@ -1,0 +1,47 @@
+# Merges a change whose check ended well, when nobody has to look at it: a newer version of a project, from its owner's
+# account, that asks for nothing new (toLookAt of tools/hub.js). This one can write, so it runs the hub's own code alone
+# and only reads what was handed in. It looks at the rules again itself: the check could have been changed with the project.
+name: merge
+on:
+  workflow_run:
+    workflows: [check]
+    types: [completed]
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency: main
+jobs:
+  merge:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      HEAD: ${{ github.event.workflow_run.head_sha }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/checkout@v5
+        with:
+          repository: iznoguuud/lfs
+          path: .lfs
+      - name: Merge it, or leave it to be looked at
+        env:
+          LFS: .lfs
+        run: |
+          number=$(gh pr list --repo "$REPO" --base main --state open --limit 200 --json number,headRefOid \
+            --jq "[.[] | select(.headRefOid == \"$HEAD\")][0].number // empty")
+          if [ -z "$number" ]; then echo "No open pull request has this commit now"; exit 0; fi
+          user=$(gh api "repos/$REPO/pulls/$number" --jq .user.id)
+          git fetch --quiet origin "pull/$number/head"
+          if reasons=$(node tools/hub.js merge origin/main "$HEAD" "$user" 2>&1 >/dev/null); then
+            gh api -X PUT "repos/$REPO/pulls/$number/merge" -f merge_method=squash -f sha="$HEAD"
+            gh workflow run list.yml --repo "$REPO"
+          else
+            printf 'The checks passed. It waits to be looked at:\n\n%s\n' "$reasons" > told.txt
+            gh pr comment "$number" --repo "$REPO" --body-file told.txt
+          fi

@@ -1,0 +1,47 @@
+# Makes list.json, and notes whose a new project is: after a merge, and once a day for the examples of LfsUI
+name: list
+on:
+  push:
+    branches: [main]
+    paths: ['projects/**', 'tools/**']
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: read
+concurrency: main
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      LFS: .lfs
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/checkout@v5
+        with:
+          repository: iznoguuud/lfs
+          path: .lfs
+          fetch-depth: 0
+      - name: The owners of new projects
+        run: |
+          for folder in projects/*/; do
+            name=$(basename "$folder")
+            if [ "$name" = '*' ] || jq -e --arg name "$name" 'has($name)' owners.json > /dev/null; then continue; fi
+            first=$(git log --diff-filter=A --format=%H -- "projects/$name/$name.lfsproj" | tail -n 1)
+            user=$(gh api "repos/$REPO/commits/$first/pulls" --jq '.[0].user.id // empty')
+            if [ -n "$user" ]; then node tools/hub.js owner "$name" "$user"; fi
+          done
+      - name: The list
+        run: |
+          node tools/hub.js list
+          git add list.json owners.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=iznoguuud -c user.email=iznoguuud@proton.me commit --quiet -m 'The list of the projects'
+          git push --quiet origin main
